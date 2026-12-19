@@ -1,0 +1,8 @@
+.single .content p > img:only-child,
+.single .content > img,
+.archive > img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem auto;
+}

@@ -59,14 +59,6 @@ hasCJKLanguage = true
 
 [menu]
   [[menu.main]]
-    weight = 1
-    identifier = "categories"
-    pre = ""
-    post = ""
-    name = "Categories"
-    url = "/categories/"
-    title = "分类"
-  [[menu.main]]
     weight = 2
     identifier = "Epinotes"
     pre = ""
@@ -74,14 +66,6 @@ hasCJKLanguage = true
     name = "Epidemiology"
     url = "/categories/Epinotes/"
     title = "流行病学笔记"
-  [[menu.main]]
-    weight = 3
-    identifier = "Recipes"
-    pre = ""
-    post = ""
-    name = "Recipes"
-    url = "/categories/recipes/"
-    title = "食单"
   [[menu.main]]
     weight = 4
     identifier = "podcasts"

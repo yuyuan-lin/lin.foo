@@ -4,7 +4,7 @@ date = 2023-11-05T00:39:31-07:00
 draft = false
 +++
 
-![yxl](/img/podcast.png)
+{{< image src="/img/podcast.png" alt="羊乘林" width="560" linked=false >}}
 
 羊乘林是一档专注于公共卫生领域的独立播客节目。每期会聚焦一个公共卫生领域的热门话题或知名人物，分享有趣的历史故事和专业知识。
 
@@ -13,9 +13,28 @@ draft = false
 欢迎点击下方的图标，或在小宇宙 App 与 Apple Podcasts 上搜索“羊乘林”订阅我们的节目。 也欢迎大家发送邮箱至 <!-- fhetydaersgjds -->lemontea.<!-- fhetgsggzzzgjds -->yxl@iclo<!-- fhetsdgrrsgjds -->ud.com 与我们交流。
 
 
-[{{< image src="/img/xiaoyuzhou.png" alt="Xiaoyuzhou" width="30%" linked=false >}}](https://www.xiaoyuzhoufm.com/podcast/624900e9f33bb86cde89b214) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [{{< image src="/img/apple_podcasts.png" alt="Apple Podcasts"  width="30%" linked=false >}}](https://podcasts.apple.com/cn/podcast/%E7%BE%8A%E4%B9%98%E6%9E%97/id1642254217)
+{{< style "display: flex; justify-content: center; gap: 1.5rem; img { display: block; width: 72px; aspect-ratio: 1; }" >}}
+[![Xiaoyuzhou](/img/xiaoyuzhou.png)](https://www.xiaoyuzhoufm.com/podcast/624900e9f33bb86cde89b214)
+[![Apple Podcasts](/img/apple_podcasts.png)](https://podcasts.apple.com/cn/podcast/%E7%BE%8A%E4%B9%98%E6%9E%97/id1642254217)
+{{< /style >}}
 
-## 往期节目
+## 第二季 · Season 2
+
+- Episode 10: [《照亮破碎之心》](https://www.xiaoyuzhoufm.com/episode/6b14d6f61cf81347ed83c8d7)
+- Episode 9: [两次诺贝尔奖，才搞明白这种致命疾病](https://www.xiaoyuzhoufm.com/episode/6ac7e8ec195d838e2aeeeed7)
+- Episode 8: [埃博拉：血疫与血殇](https://www.xiaoyuzhoufm.com/episode/6a55c50f27a4eec16c405b71)
+- Episode 7: [汉坦病毒知识点速通](https://www.xiaoyuzhoufm.com/episode/6a03f1751b7bd502950b7db5)
+- Episode 6: [《重症之后》：抢救成功了！然后呢？](https://www.xiaoyuzhoufm.com/episode/69d7a7e3b977fb2c47850b03)
+- Episode 5: [我们为什么要睡觉？](https://www.xiaoyuzhoufm.com/episode/69b522bef8b8079bfa46ebcf)
+- Episode 4: [电影《黑水》：PFAS 带来的环境健康危机](https://www.xiaoyuzhoufm.com/episode/691aa708cbba038b42e45ac9)
+- Episode 3: [《多巴胺国度》：我们为什么会上瘾？](https://www.xiaoyuzhoufm.com/episode/68fd84b101567203210a7c82)
+- Episode 2: [我们时代的神经与精神疾病](https://www.xiaoyuzhoufm.com/episode/685d1c2c08d8fd858620563f)
+- Episode 1: [性别攸关](https://www.xiaoyuzhoufm.com/episode/67cd2ca50766616acd9f4efc)
+
+## 第一季 · Season 1
+
+- Episode 16: [模糊的记忆与迷失的时间：痴呆与认知功能障碍](https://www.xiaoyuzhoufm.com/episode/66de7e1bee04007d882bd7f6)
+- Episode 15: [从《繁花》中的甲肝大流行，浅谈病毒性肝炎](https://www.xiaoyuzhoufm.com/episode/65b70d101ed6d5797f46898d)
 - Episode 14: [从家庭暴力到性别观念，工具变量如何赋能社会研究](https://www.xiaoyuzhoufm.com/episode/653f16fe0255cd89fd4540f4)
 - Episode 13: [在随机喝咖啡的日子里，人们多走了 1000 步 | 咖啡与流行病](https://www.xiaoyuzhoufm.com/episode/64c6120ce8176c3ff8096d24)
 - Episode 12: [当我们谈论糖的时候，我们在谈论什么](https://www.xiaoyuzhoufm.com/episode/647d35131672628240e0bae1)
